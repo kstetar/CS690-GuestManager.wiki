@@ -34,16 +34,16 @@ Back home, Olivia looks at her scattered notes again. Some guests confirmed, som
 
 ## Requirements
 
-**Business requirement** 
+### Business requirement
 
 Provide a central console interface for the guest host to manage guest invites, tracking RSVP status, record guest details such as +1 and dietary restrictions/choices, which will ensure accurate event planning and eliminate lost data.
 
 **Use Cases**
 * UC01 Manage Guest List
 * UC02 Track RSVP status
-* UC03 Individual or +1
+* UC03 Individual or "Plus-one"
 * UC04 Dietary
-* UC05 Reporting(Event Summary of above)
+* UC05 Reporting
 
 **Functional Requirements**
 
@@ -57,7 +57,7 @@ Provide a central console interface for the guest host to manage guest invites, 
   * [FR04: View RSVP Status](https://github.com/kstetar/CS690-GuestManager/issues/4)
 
 	
-* UC03 Individual or +1
+* UC03 Individual or "Plus-one"
   * [FR05: Assign plus-one](https://github.com/kstetar/CS690-GuestManager/issues/5)
   * [FR06: Link plus-one and accept dietary needs](https://github.com/kstetar/CS690-GuestManager/issues/6)
 
@@ -67,7 +67,7 @@ Provide a central console interface for the guest host to manage guest invites, 
   * [FR08: View dietary notes](https://github.com/kstetar/CS690-GuestManager/issues/8)
 
 
-* UC05 Reporting(Event Summary of above)
+* UC05 Reporting
   * [FR09: Track headcount](https://github.com/kstetar/CS690-GuestManager/issues/9)
   * [FR10: Diet needs tracking](https://github.com/kstetar/CS690-GuestManager/issues/10)
 
@@ -78,6 +78,6 @@ Provide a central console interface for the guest host to manage guest invites, 
 
 **Constraints**
 
-* UI: console
+* UI: Console
 * Tech Stack: .NET 10
 
