@@ -68,7 +68,7 @@ Provide a central console interface for the guest host to manage guest invites, 
 
 
 * UC05 Reporting(Event Summary of above)
-  * [FR09: Track headcount(including plus-ones)](https://github.com/kstetar/CS690-GuestManager/issues/9)
+  * [FR09: Track headcount](https://github.com/kstetar/CS690-GuestManager/issues/9)
   * [FR10: Diet needs tracking](https://github.com/kstetar/CS690-GuestManager/issues/10)
 
 
