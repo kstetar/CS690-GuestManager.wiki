@@ -36,47 +36,47 @@ Back home, Olivia looks at her scattered notes again. Some guests confirmed, som
 
 ### Business requirement
 
-Provide a central console interface for the guest host to manage guest invites, tracking RSVP status, record guest details such as +1 and dietary restrictions/choices, which will ensure accurate event planning and eliminate lost data.
+Provide a central console interface for the guest host to manage guest invites, tracking RSVP status, record guest details such as "Plus-one" and dietary restrictions/choices, which will ensure accurate event planning and eliminate lost data.
 
-**Use Cases**
-* UC01 Manage Guest List
-* UC02 Track RSVP status
-* UC03 Individual or "Plus-one"
-* UC04 Dietary
-* UC05 Reporting
+### Use Cases
+* **UC01 Manage Guest List**
+* **UC02 Track RSVP status**
+* **UC03 Individual or "Plus-one"**
+* **UC04 Dietary**
+* **UC05 Reporting**
 
-**Functional Requirements**
+### Functional Requirements
 
-* UC01 Manage Guest List
+* **UC01 Manage Guest List**
   * [FR01: Add Guest](https://github.com/kstetar/CS690-GuestManager/issues/1)
   * [FR02: Remove Guest](https://github.com/kstetar/CS690-GuestManager/issues/2)
 
 	
-* UC02 Track RSVP status
+* **UC02 Track RSVP status**
   * [FR03:  RSVP Status](https://github.com/kstetar/CS690-GuestManager/issues/3)
   * [FR04: View RSVP Status](https://github.com/kstetar/CS690-GuestManager/issues/4)
 
 	
-* UC03 Individual or "Plus-one"
+* **UC03 Individual or "Plus-one"**
   * [FR05: Assign plus-one](https://github.com/kstetar/CS690-GuestManager/issues/5)
   * [FR06: Link plus-one and accept dietary needs](https://github.com/kstetar/CS690-GuestManager/issues/6)
 
 
-* UC04 Dietary
+* **UC04 Dietary**
   * [FR07: Record Dietary Restrictions/choice](https://github.com/kstetar/CS690-GuestManager/issues/7)
   * [FR08: View dietary notes](https://github.com/kstetar/CS690-GuestManager/issues/8)
 
 
-* UC05 Reporting
+* **UC05 Reporting**
   * [FR09: Track headcount](https://github.com/kstetar/CS690-GuestManager/issues/9)
   * [FR10: Diet needs tracking](https://github.com/kstetar/CS690-GuestManager/issues/10)
 
 
-**Non-Functional Requirements:**
+### Non-Functional Requirements:
 * [NFR01: Data Persistence](https://github.com/kstetar/CS690-GuestManager/issues/11)
 
 
-**Constraints**
+### Constraints
 
 * UI: Console
 * Tech Stack: .NET 10
