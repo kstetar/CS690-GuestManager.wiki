@@ -36,7 +36,7 @@ Back home, Olivia looks at her scattered notes again. Some guests confirmed, som
 
 ### Business Requirement
 
-Provide a central console interface for the guest host to manage guest invites, tracking RSVP status, record guest details such as "Plus-one" and dietary restrictions/choices, which will ensure accurate event planning and eliminate lost data.
+Provide a console interface for the event host to manage guest invites, track RSVP status, record guest details such as "Plus-one" and dietary restrictions/choices, which will ensure accurate event planning and eliminate lost data.
 
 ### Use Cases
 * **UC01 Manage Guest List**
