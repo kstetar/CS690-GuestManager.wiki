@@ -48,40 +48,32 @@ Provide a central console interface for the guest host to manage guest invites, 
 **Functional Requirements**
 
 * UC01 Manage Guest List
-  * FR01: Add Guest
-     * Priority: High
-  * FR02: Remove Guest		
-     * Priority: Med
+  * [FR01: Add Guest](https://github.com/kstetar/CS690-GuestManager/issues/1)
+  * [FR02: Remove Guest](https://github.com/kstetar/CS690-GuestManager/issues/2)
+
 	
 * UC02 Track RSVP status
-  * FR03:  RSVP Status		
-     * Priority: High
-  * FR04: View RSVP Status	
-     * Priority: High
+  * [FR03:  RSVP Status](https://github.com/kstetar/CS690-GuestManager/issues/3)
+  * [FR04: View RSVP Status](https://github.com/kstetar/CS690-GuestManager/issues/4)
+
 	
 * UC03 Individual or +1
-  * FR05: Assign plus-one
-     * Priority: Medium
-  * FR06: Link plus-one and accept dietary needs
-     * Priority: Low 
-     * Doesn’t need to be individually manageable, but needs to increment guest count, dietary count
+  * [FR05: Assign plus-one](https://github.com/kstetar/CS690-GuestManager/issues/5)
+  * [FR06: Link plus-one and accept dietary needs](https://github.com/kstetar/CS690-GuestManager/issues/6)
+
 
 * UC04 Dietary
-  * FR07: Record Dietary Restrictions/choice
-     * Priority: Medium
-  * FR08: View dietary notes
-     * Priority Medium
+  * [FR07: Record Dietary Restrictions/choice](https://github.com/kstetar/CS690-GuestManager/issues/7)
+  * [FR08: View dietary notes](https://github.com/kstetar/CS690-GuestManager/issues/8)
+
 
 * UC05 Reporting(Event Summary of above)
-  * FR09: Track headcount(including plus-ones)
-     * Priority: High
-  * FR10: Diet needs tracking
-     * Priority: LOw
+  * [FR09: Track headcount(including plus-ones)](https://github.com/kstetar/CS690-GuestManager/issues/9)
+  * [FR10: Diet needs tracking](https://github.com/kstetar/CS690-GuestManager/issues/10)
 
 
 **Non-Functional Requirements:**
-* NFR01: Data Persistence
-  * Priority: High
+* [NFR01: Data Persistence](https://github.com/kstetar/CS690-GuestManager/issues/11)
 
 
 **Constraints**
