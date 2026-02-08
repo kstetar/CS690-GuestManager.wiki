@@ -34,7 +34,7 @@ Back home, Olivia looks at her scattered notes again. Some guests confirmed, som
 
 ## Requirements
 
-### Business requirement
+### Business Requirement
 
 Provide a central console interface for the guest host to manage guest invites, tracking RSVP status, record guest details such as "Plus-one" and dietary restrictions/choices, which will ensure accurate event planning and eliminate lost data.
 
@@ -72,7 +72,7 @@ Provide a central console interface for the guest host to manage guest invites, 
   * [FR10: Diet needs tracking](https://github.com/kstetar/CS690-GuestManager/issues/10)
 
 
-### Non-Functional Requirements:
+### Non-Functional Requirements
 * [NFR01: Data Persistence](https://github.com/kstetar/CS690-GuestManager/issues/11)
 
 
