@@ -78,6 +78,6 @@ Provide a central console interface for the guest host to manage guest invites, 
 
 **Constraints**
 
-* UI: should be console based 
+* UI: console
 * Tech Stack: .NET 10
 
