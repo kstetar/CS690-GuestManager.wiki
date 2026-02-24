@@ -1,4 +1,4 @@
 # Architectural Diagram
-<img width="975" height="916" alt="image" src="https://github.com/user-attachments/assets/cfc662ee-2090-4ab8-8b87-fabd49b1b420" />
+<img width="819" height="774" alt="image" src="https://github.com/user-attachments/assets/7589b7ba-7c14-4a61-aef5-55865baf152b" />
 
 
