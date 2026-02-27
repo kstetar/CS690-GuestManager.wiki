@@ -1,4 +1,3 @@
 # DOMAIN MODEL
-<img width="975" height="987" alt="image" src="https://github.com/user-attachments/assets/f4ecac9a-410a-4e9c-9fe1-99b0d069ed06" />
-
+<img width="720" height="610" alt="image" src="https://github.com/user-attachments/assets/87ba8f74-26de-438c-86d6-a98f0696470a" />
 
