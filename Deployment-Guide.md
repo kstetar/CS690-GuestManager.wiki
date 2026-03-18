@@ -7,7 +7,7 @@ This document is intended for a semi-technical party to run and maintain the app
 * Unzip it in your local working directory
 
 ### Running the application
-* Install .NET runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download)
+* Install [.NET 10.0 runtime](https://dotnet.microsoft.com/en-us/download) 
 * Inside the previously unzipped directory
      * `dotnet GuestManager.dll`
 
