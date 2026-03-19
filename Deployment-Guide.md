@@ -2,7 +2,7 @@ This document is intended for a semi-technical party to run and maintain the app
 
 ### Download the executable
 * Go to the latest release
-     * https://https://github.com/kstetar/CS690-GuestManager/releases/
+     * https://github.com/kstetar/CS690-GuestManager/releases/
 * Download the executable `GuestManager.zip`
 * Unzip it in your local working directory
 
