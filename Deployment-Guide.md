@@ -10,6 +10,6 @@ This document is intended for a semi-technical party to run and maintain the app
 * Install [.NET 10.0 runtime](https://dotnet.microsoft.com/en-us/download) 
 * Inside the previously unzipped directory
      * `dotnet GuestManager.dll`
-
+* For detailed Usage Instructions, see [User Guide](https://github.com/kstetar/CS690-GuestManager/wiki/User-Guide)
 
 
