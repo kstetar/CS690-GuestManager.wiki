@@ -84,9 +84,11 @@ Press any key to return to guest profile...
    - **Vegan**
    - **Gluten-Free**
    - **Nut Allergy**
+  - **Other**
    - **Cancel** - Return to guest profile without changes
-5. You will see a [SUCCESS] message confirming the update
-6. Press any key to return to the guest profile
+5. If **Other** is selected, type a custom dietary note and press Enter
+6. You will see a [SUCCESS] message confirming the update
+7. Press any key to return to the guest profile
 
 **Example:**
 ```
@@ -99,6 +101,7 @@ ______________________________________________
 > Vegan
   Gluten-Free
   Nut Allergy
+  Other
   Cancel
 
 [SUCCESS] Diet updated to: Vegan.
@@ -113,7 +116,6 @@ Press any key to return to guest profile...
 2. Use arrow keys to navigate to the guest and press Enter
 3. Select **Manage Plus-One** from the guest profile menu
 4. If no companion exists:
-   - You will see: "Currently assigned: None"
    - Enter the companion's name (or type `0` to cancel and return to guest profile)
 5. You will be prompted to select the companion's dietary restrictions:
    - Use arrow keys to navigate through options and press Enter:
@@ -122,14 +124,14 @@ Press any key to return to guest profile...
      - Vegan
      - Gluten-Free
      - Nut Allergy
-6. You will see a [SUCCESS] message confirming the companion was added
-7. Press any key to return to the guest profile
+    - Other
+6. If **Other** is selected, type a custom dietary note and press Enter
+7. You will see a [SUCCESS] message confirming the companion was added
+8. Press any key to return to the guest profile
 
 **Example - Adding a Companion:**
 ```
 MANAGE PLUS-ONE: JANE SMITH
-Currently assigned: None
-
 Enter plus-one's name (or '0' to cancel): Mark Johnson
 Select diet for Mark Johnson:
 Use Up/Down arrows to navigate, Enter to select.
@@ -140,6 +142,7 @@ ______________________________________________
   Vegan
   Gluten-Free
   Nut Allergy
+  Other
 
 [SUCCESS] Mark Johnson added.
 Press any key to return to guest profile...
@@ -179,15 +182,17 @@ Press any key to return to guest profile...
 - Companions appear indented under their guest with a " + " prefix
 
 **Section 2: Total Headcount**
-- **Total Headcount (Confirmed +1s):** Number of confirmed guests + confirmed companions
-  - Only counts guests with "Confirmed" status and their confirmed companions
+- **Total Confirmed (incl. Companion):** Number of confirmed guests + companions linked to confirmed guests
+  - Only counts guests with "Confirmed" status and their companions
   - Does not include "Pending" or "Declined" guests
 - **Pending Replies:** Number of guests with "Pending" status
 
 **Section 3: Dietary Breakdown**
 - Shows counts for each dietary restriction among confirmed guests
-- Only includes confirmed guests and their confirmed companions
+- Only includes confirmed guests and their companions
 - Does not include pending or declined guests
+- Entries with **Other** are grouped under **Other** in totals
+- Custom notes for **Other** appear in the row-level DIET column as `Other: <typed note>`
 
 3. Press any key to return to the main menu
 
@@ -204,7 +209,7 @@ John Doe              | Confirmed  | Gluten-Free
 ==============================================
                   TOTALS
 ==============================================
-Total Headcount (Confirmed +1s): 3
+Total Confirmed (incl. Companion): 3
 Pending Replies: 1
 
 -- DIETARY BREAKDOWN --
